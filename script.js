@@ -2,31 +2,24 @@
 // PERSONALIZE THIS PART ❤️
 // ================================
 const CONFIG = {
-  herName: "My love",
+  herName: "Lilly :- Mine love",
 
   // Optional: set the date you got together to show a live counter.
   // Format: "YYYY-MM-DD" (example: "2024-02-14"). Leave null to hide it.
-  startDate: "2026-09-26",
+  startDate: "2026-12-08",
 
   memories: [
     { image: "11.jpeg", title: "where it all began ♡" },
     { image: "12.jpeg", title: "my favorite smile" },
-    { image: "13.jpeg", title: "just us ♡" },
     { image: "1.jpeg",  title: "that beautiful day" },
-    { image: "15.jpeg",  title: "one of my favorite memories" },
     { image: "3.jpeg",  title: "with you, always" },
     { image: "4.jpeg",  title: "a moment I would replay" },
-    { image: "16.jpeg",  title: "us being silly" },
     { image: "6.jpeg",  title: "and many more to come" },
     { image: "7.jpeg",  title: "my happy place" },
     { image: "8.jpeg",  title: "little moments, big love" },
     { image: "9.jpeg",  title: "Mine Cutiee" },
-    { image: "14.jpeg",  title: "a moment I would replay" },
-    { image: "17.jpeg",  title: "us being silly" },
-    { image: "18.jpeg",  title: "and many more to come" },
-    { image: "19.jpeg",  title: "my happy place" },
-    { image: "20.jpeg",  title: "little moments, big love" },
-    { image: "21.jpeg",  title: "you + me" },
+    { image: "2.jpeg",  title: "a moment I would replay" },
+    { image: "5.jpeg",  title: "us being silly" },
     { image: "10.jpeg", title: "forever kind of feeling" }
   ],
 
@@ -34,12 +27,12 @@ const CONFIG = {
   // 1) Put your video files inside the "clips" folder.
   // 2) Add one line per clip below. Use .mp4 (H.264) so it plays on every phone.
   // 3) Optional "poster" = a photo shown before play (e.g. "11.jpeg").
-  clips: [
-    { src: "clips/clip1.mp4", title: "this one makes me smile ♡" },
-    { src: "clips/clip2.mp4", title: "your laugh, on repeat" },
-    { src: "clips/clip3.mp4", title: "us being silly", poster: "14.jpeg" },
-    { src: "clips/clip4.mp4", title: "my favorite moment" },
-  ],
+  // clips: [
+  //   { src: "clips/clip1.mp4", title: "this one makes me smile ♡" },
+  //   { src: "clips/clip2.mp4", title: "your laugh, on repeat" },
+  //   { src: "clips/clip3.mp4", title: "us being silly", poster: "14.jpeg" },
+  //   { src: "clips/clip4.mp4", title: "my favorite moment" },
+  // ],
 
   // ---- Romantic quotes (rotates automatically) ----
   quotes: [
@@ -49,7 +42,7 @@ const CONFIG = {
     { text: "Somewhere between your first smile and now, my heart quietly moved in with you.", by: "— a tiny confession" },
     { text: "With you, even silence feels like my favorite song.", by: "— forever yours" },
     { text: "If I could go back and choose again, I'd walk straight to you.", by: "— no hesitation" },
-    { text: "You're the person my heart looks for in every crowd.", by: "— just you" },
+    { text: "உன் சிரிப்பைப் பார்த்தாலே என் நாள் அழகாகிவிடுகிறது", by: "— just you" },
     { text: "Loving you is the easiest, softest, most certain thing I've ever done.", by: "— truly" },
     { text: "Whatever my future holds, I hope it holds your hand.", by: "— my wish" }
   ],
@@ -64,14 +57,14 @@ const CONFIG = {
   ],
 
   loveNotes: [
-    "You are my favorite person in the whole wide world. ♡",
+    "ஆயிரம் முறை பிறந்தாலும், ஒவ்வொரு முறையும் உன்னையே காதலிப்பேன். ♾️❤️ ♡",
     "Drink some water, eat something, and know I'm proud of you. 🌷",
-    "I fall for you a little more every single day.",
+    "நீ இல்லாத நாட்களிலும், என் நினைவுகள் உன்னுடன்தான் வாழ்கின்றன. 🌙💭",
     "Your smile is my favorite view. Always.",
-    "Whatever today looks like, I'm on your team. Forever.",
+    "உன் அருகில் இருக்கும் போது, நேரம் கூட மெதுவாக நகர வேண்டும் என்று தோன்றுகிறது. ⏳🥹",
     "Imagine me hugging you right now. Tight. Very tight. 🤗",
-    "You're the reason ordinary days feel special.",
-    "If you're reading this, you're being loved right now. ♥",
+    "என் கண்கள் தேடும் அழகான முகம் நீதான். 👀💘",
+    "உன்னைப் பார்த்த பிறகுதான் காதலின் அழகு எனக்குப் புரிந்தது. 🌷❤️♥",
     "I'd choose you in every lifetime.",
     "You're not just my love. You're my home. 🏡"
   ]
